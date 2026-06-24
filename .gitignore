@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+data/benign/
+data/malignant/
+models/*.h5
+results/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+Thumbs.db
